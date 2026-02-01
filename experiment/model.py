@@ -4,6 +4,7 @@ import torch.nn.functional as F
 import torchcde
 
 
+# VAR model for baseline comparison
 class VAR(nn.Module):
     def __init__(self, window_size : int):
         super().__init__()
